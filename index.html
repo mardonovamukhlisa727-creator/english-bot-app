@@ -131,15 +131,76 @@
   .badges svg{width:32px;height:32px}
 
   .nav{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(12px + env(safe-area-inset-bottom));z-index:5;width:min(448px,calc(100% - 32px));height:70px;border-radius:26px;background:var(--purple);display:flex;align-items:center;justify-content:space-around;box-shadow:0 6px 0 var(--purple-d),0 14px 24px rgba(43,33,96,.25)}
-  .nav button{width:70px;height:56px;border:0;border-radius:18px;background:transparent;color:#E5DCFF;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-size:11px;font-weight:900}
+  .nav{padding:0 6px}
+  .nav button{flex:1;min-width:0;max-width:80px;height:56px;padding:0;border:0;border-radius:18px;background:transparent;color:#E5DCFF;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-size:11px;font-weight:900}
   .nav button svg{width:24px;height:24px}
   .nav button.on{background:rgba(255,255,255,.22);color:#fff}
-  .toast{position:fixed;left:50%;bottom:98px;transform:translateX(-50%);z-index:9;width:max-content;max-width:calc(100% - 40px);padding:12px 16px;border-radius:18px;background:var(--ink);color:#fff;font-weight:900;box-shadow:0 10px 24px rgba(0,0,0,.25);display:none}
+  .toast{position:fixed;left:50%;top:calc(12px + env(safe-area-inset-top));transform:translateX(-50%);z-index:9;width:max-content;max-width:calc(100% - 40px);padding:12px 16px;border-radius:18px;background:var(--ink);color:#fff;font-weight:900;box-shadow:0 10px 24px rgba(0,0,0,.25);display:none}
   .demo{text-align:center}
   .demo span{display:inline-block;padding:6px 14px;border-radius:999px;background:#fff;font-weight:900;color:var(--muted)}
   @media (max-width:370px){.title{font-size:40px}.title.sm{font-size:34px}.hero-char{width:150px;height:180px}.qbtn i{width:46px;height:46px}.qbtn{font-size:11px}}
   @media (prefers-reduced-motion: no-preference){.twinkle{animation:tw 2.4s ease-in-out infinite alternate}@keyframes tw{from{transform:scale(.8);opacity:.7}to{transform:scale(1.15);opacity:1}}}
+  /* --- Ichki sahifalar --- */
+  .page-head{display:flex;align-items:center;gap:10px}
+  .page-head h2{flex:1;min-width:0;margin:0;padding:10px 18px;border-radius:999px;background:#fff;font-family:'Baloo 2',sans-serif;font-size:22px;font-weight:800;color:var(--purple-d);box-shadow:0 6px 0 rgba(43,33,96,.12);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .hello{border:0;text-align:left;cursor:pointer;font:inherit}
+  .more{display:inline-flex;align-items:center;gap:4px;margin-top:12px;padding:0;border:0;background:none;font-weight:900;font-size:14px;color:var(--purple)}
+  .tap{cursor:pointer}
+  .field{display:flex;flex-direction:column;gap:6px}
+  .field label,.field .lbl{font-weight:900;color:var(--muted);font-size:14px}
+  .input{width:100%;height:52px;border:3px solid #E3D9FF;border-radius:16px;padding:0 14px;background:#FAF7FF;font:inherit;font-size:16px;font-weight:800;color:var(--ink)}
+  .input:focus{outline:none;border-color:var(--purple)}
+  .inline{display:flex;gap:8px}
+  .inline .input{flex:1;min-width:0}
+  .inline .b3{flex:none}
+  .gcard{padding:12px;border-radius:20px;background:#F4EEFF;display:flex;flex-direction:column;gap:10px}
+  .gcard .row b{font-size:17px;font-weight:900;min-width:0;overflow:hidden;text-overflow:ellipsis}
+  .gcard .acts{display:grid;grid-template-columns:1fr 1fr 52px;gap:8px}
+  .mini{height:42px;border:0;border-radius:14px;display:inline-flex;align-items:center;justify-content:center;gap:6px;font-size:14px;font-weight:900;color:var(--ink);background:#fff;box-shadow:0 4px 0 #D9CCFF}
+  .mini svg{width:18px;height:18px}
+  .mini.danger{background:#FFE3EC;box-shadow:0 4px 0 #F7BACD}
+  .mini:active{transform:translateY(2px);box-shadow:0 2px 0 #D9CCFF}
+  .pill{padding:4px 10px;border-radius:999px;font-size:12px;font-weight:900;background:#E3DCF5;color:var(--muted);white-space:nowrap}
+  .pill.ok{background:#D5F5E0;color:#1E7A40}
+  .pill.new{background:#FFF3C4;color:#7A5600}
+  .prize{display:flex;align-items:center;gap:12px;padding:12px;border-radius:20px;background:#F4EEFF}
+  .prize .medal{width:44px;height:44px;font-size:20px}
+  .prize b{display:block;font-size:17px;font-weight:900}
+  .prize small{font-weight:800;color:var(--muted)}
+  .prize .input{height:46px}
+  .big-count{display:flex;align-items:baseline;gap:8px;font-family:'Baloo 2',sans-serif}
+  .big-count b{font-size:46px;line-height:1;color:#fff}
+  .big-count span{font-size:18px;font-weight:800}
+  .rules{display:flex;flex-direction:column;gap:8px;margin-top:12px}
+  .rules div{display:flex;align-items:center;gap:10px;padding:10px 12px;border-radius:16px;background:#F4EEFF;font-weight:900}
+  .rules i{width:36px;height:36px;flex:none;border-radius:12px;display:flex;align-items:center;justify-content:center;background:var(--c)}
+  .rules i svg{width:20px;height:20px}
+  .rules em{margin-left:auto;font-style:normal;font-family:'Baloo 2',sans-serif;font-size:18px;color:var(--green-d)}
+  .profile{display:flex;flex-direction:column;align-items:center;text-align:center;gap:8px}
+  .profile .avatar{width:96px;height:96px;font-size:44px;border-width:5px}
+  .profile strong{font-family:'Baloo 2',sans-serif;font-size:24px;color:var(--purple-d)}
+  .note{margin:0;font-size:14px;font-weight:800;color:var(--muted)}
+  .lock{display:flex;align-items:center;gap:10px;padding:12px;border-radius:16px;background:#FFF8E1;font-weight:800;font-size:14px}
+  .lock svg{width:24px;height:24px;flex:none}
+
+  /* Saqlanmagan o'zgarishlar paneli */
+  .pending{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(92px + env(safe-area-inset-bottom));z-index:6;width:min(448px,calc(100% - 32px));display:flex;align-items:center;gap:10px;padding:10px 10px 10px 16px;border-radius:22px;background:var(--ink);color:#fff;box-shadow:0 12px 24px rgba(43,33,96,.3)}
+  .pending span{flex:1;min-width:0;font-weight:900;font-size:14px;line-height:1.2}
+  .pending small{display:block;font-weight:700;opacity:.8;font-size:12px}
+  .pending .b3{height:44px;padding:0 14px;font-size:16px}
+  .pending .x{width:40px;height:40px;flex:none;border:0;border-radius:12px;background:rgba(255,255,255,.14);color:#fff;display:flex;align-items:center;justify-content:center}
+  .pending .x svg{width:18px;height:18px}
+  body.has-pending .app{padding-bottom:180px}
+
+  /* PIN oynasi */
+  .modal{position:fixed;inset:0;z-index:20;display:flex;align-items:flex-end;justify-content:center;background:rgba(43,33,96,.45);padding:16px}
+  .modal .sheet{width:min(448px,100%);border-radius:28px;background:#fff;padding:20px;display:flex;flex-direction:column;gap:12px;box-shadow:0 10px 0 rgba(43,33,96,.15);margin-bottom:env(safe-area-inset-bottom)}
+  .modal h3{margin:0;font-family:'Baloo 2',sans-serif;font-size:22px;color:var(--purple-d)}
+  .modal .two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .pin{letter-spacing:8px;text-align:center;font-size:24px}
+  .b3.ghost{--c:#F1EBFF;--sh:#D9CCFF;color:var(--ink)}
 </style>
+
 </head>
 <body>
 <div class="sky" aria-hidden="true">
@@ -150,12 +211,9 @@
   <svg class="twinkle" style="right:12%;top:110px;width:14px;height:14px;animation-delay:.8s" viewBox="0 0 24 24"><path d="M12 2l2.6 6.6L21 9.5l-5 4.4 1.5 6.6L12 17l-5.5 3.5L8 13.9 3 9.5l6.4-.9z" fill="#fff"/></svg>
 </div>
 <main class="app" id="app"></main>
-<nav class="nav" aria-label="Bo'limlar">
-  <button class="on" data-go="top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg>Asosiy</button>
-  <button data-go="stats"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M5 20V11M12 20V5M19 20v-6"/></svg>Natijalar</button>
-  <button data-go="rating"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0z"/></svg>Reyting</button>
-  <button data-go="prizes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13M5 12v9h14v-9"/><path d="M12 8C10 4 7 4 7 6s3 2 5 2c2 0 5 0 5-2s-3-2-5 2"/></svg>Sovg'alar</button>
-</nav>
+<div class="pending" id="pending" role="status" style="display:none"></div>
+<nav class="nav" id="nav" aria-label="Bo'limlar"></nav>
+<div class="modal" id="modal" style="display:none"></div>
 <div class="toast" id="toast" role="status"></div>
 
 <template id="char-student">
@@ -207,84 +265,131 @@
 <script>
 (function () {
   "use strict";
-  var tg = window.Telegram && window.Telegram.WebApp;
+  const tg = window.Telegram && window.Telegram.WebApp;
   if (tg) {
     tg.ready();
     tg.expand();
     try { tg.setHeaderColor("#5EC1FF"); tg.setBackgroundColor("#EFE6FF"); } catch (e) {}
   }
+  const inTelegram = !!(tg && tg.sendData && tg.platform && tg.platform !== "unknown");
 
   // ---------- Ma'lumot: botdan (?d=...) yoki namuna ----------
   function decodePayload() {
-    var d = new URLSearchParams(location.search).get("d");
+    const d = new URLSearchParams(location.search).get("d");
     if (!d) return null;
     try {
-      var b64 = d.replace(/-/g, "+").replace(/_/g, "/");
+      let b64 = d.replace(/-/g, "+").replace(/_/g, "/");
       while (b64.length % 4) b64 += "=";
-      var bin = atob(b64);
-      var bytes = new Uint8Array(bin.length);
-      for (var i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+      const bin = atob(b64);
+      const bytes = new Uint8Array(bin.length);
+      for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
       return JSON.parse(new TextDecoder().decode(bytes));
     } catch (e) { return null; }
   }
-  var payload = decodePayload();
-  var DEMO = !payload;
-  var data = payload || {
-    role: "student", canSwitch: true, name: "Ali", tokens: 128, rank: 3, submitted: 24, streak: 7,
+  const payload = decodePayload();
+  const DEMO = !payload;
+  // Namuna rejimida (ilova bot tugmasisiz ochilganda) rolni almashtirib bo'lmaydi
+  const data = payload || {
+    role: "student", canSwitch: false, pin: false, name: "Ali", tokens: 128, rank: 3, submitted: 24, streak: 7,
     leaders: [
       { name: "Madina K.", tokens: 150 }, { name: "Jasur T.", tokens: 141 },
-      { name: "Ali", tokens: 128, me: true }, { name: "Sevara R.", tokens: 119 }
+      { name: "Ali", tokens: 128, me: true }, { name: "Sevara R.", tokens: 119 }, { name: "Bekzod", tokens: 96 }
     ],
     prizes: ["Kitob + sertifikat", "Daftar to'plami", "Shirinlik"],
     deadline: "2026-12-31",
-    task: { group: "Elementary 16:00", count: 10 },
+    task: { group: "5-A sinf", count: 10 },
     today: { homework: 18, fixes: 5, active: 18, tokens: 96, students: 24 },
     groups: [
-      { id: "elem_1600", name: "Elementary 16:00", keyCount: 10 },
-      { id: "preint_mw", name: "Pre-Int Mon-Wed", keyCount: 0 },
-      { id: "inter_tt", name: "Intermediate Tue-Thu", keyCount: 6 }
+      { id: "g1", name: "5-A sinf", keyCount: 10 },
+      { id: "g2", name: "6-B sinf", keyCount: 0 },
+      { id: "g3", name: "7-V sinf", keyCount: 6 }
     ]
   };
-  var tgUser = tg && tg.initDataUnsafe && tg.initDataUnsafe.user;
-  var photoUrl = tgUser && tgUser.photo_url;
+  data.groups = data.groups || [];
+  data.leaders = data.leaders || [];
+  data.prizes = data.prizes || [];
+  const isTeacher = data.role === "teacher";
+  const tgUser = tg && tg.initDataUnsafe && tg.initDataUnsafe.user;
+  const photoUrl = tgUser && tgUser.photo_url;
 
   // ---------- Yordamchilar ----------
-  function esc(v) {
-    return String(v == null ? "" : v).replace(/[&<>"']/g, function (c) {
-      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
-    });
-  }
+  const esc = (v) => String(v == null ? "" : v).replace(/[&<>"']/g, (c) =>
+    ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   // Telegram ismidagi bezak belgilarni (·●♥ va h.k.) olib tashlaymiz
-  function cleanName(n) {
-    return String(n || "").replace(/[^\p{L}\p{N}\s'’ʻʼ-]/gu, " ").replace(/\s+/g, " ").trim();
-  }
-  function firstName(n) { return cleanName(n).split(" ")[0] || "Do'st"; }
-  function initial(n) { return esc((cleanName(n)[0] || "?").toUpperCase()); }
+  const cleanName = (n) => String(n || "").replace(/[^\p{L}\p{N}\s'’ʻʼ-]/gu, " ").replace(/\s+/g, " ").trim();
+  const oneLine = (v, max) => String(v || "").replace(/\s+/g, " ").trim().slice(0, max || 40);
+  const firstName = (n) => cleanName(n).split(" ")[0] || "Do'st";
+  const initial = (n) => esc((cleanName(n)[0] || "?").toUpperCase());
+  const keyCount = (t) => new Set((String(t).match(/(\d+)\s*[:.)\-]/g) || []).map((m) => parseInt(m, 10))).size;
   function daysLeft() {
-    var end = new Date((data.deadline || "2026-12-31") + "T23:59:59");
+    const end = new Date((data.deadline || "2026-12-31") + "T23:59:59");
     return Math.max(0, Math.ceil((end - new Date()) / 86400000));
   }
-  function avatar() {
-    return photoUrl
-      ? '<div class="avatar"><img src="' + esc(photoUrl) + '" alt=""></div>'
-      : '<div class="avatar">' + initial(data.name) + "</div>";
-  }
-  var toastTimer;
+  const avatar = () => photoUrl
+    ? `<div class="avatar"><img src="${esc(photoUrl)}" alt=""></div>`
+    : `<div class="avatar">${initial(data.name)}</div>`;
+  let toastTimer;
   function toast(msg) {
-    var t = document.getElementById("toast");
+    const t = document.getElementById("toast");
     t.textContent = msg; t.style.display = "block";
-    clearTimeout(toastTimer); toastTimer = setTimeout(function () { t.style.display = "none"; }, 3200);
+    clearTimeout(toastTimer); toastTimer = setTimeout(() => { t.style.display = "none"; }, 3200);
+  }
+  function confirmBox(text, cb) {
+    if (tg && tg.showConfirm && tg.isVersionAtLeast && tg.isVersionAtLeast("6.2")) tg.showConfirm(text, (ok) => ok && cb());
+    else if (window.confirm(text)) cb();
   }
   function send(obj, okText) {
-    // Telegram ichida (platform != unknown) bo'lsak, sendData ishlaydi
-    if (tg && tg.sendData && tg.platform && tg.platform !== "unknown") {
-      try { tg.sendData(JSON.stringify(obj)); return; } catch (e) {}
+    if (inTelegram && !DEMO) {
+      const raw = JSON.stringify(obj);
+      if (new TextEncoder().encode(raw).length > 4000) { toast("Juda ko'p o'zgarish. Bir qismini saqlab, keyin davom eting."); return false; }
+      try { tg.sendData(raw); return true; } catch (e) {}
     }
     toast(DEMO ? "Namuna rejimi: " + okText
                : "Bu tugma bot menyusidagi «📱 Ilovani ochish» orqali ochilganda ishlaydi.");
+    return false;
   }
 
-  var I = {
+  // ---------- Saqlanmagan o'zgarishlar (navbat) ----------
+  const STORE = "eb_pending_" + (DEMO ? "demo" : data.role);
+  let pending = [];
+  try { pending = JSON.parse(localStorage.getItem(STORE) || "[]"); } catch (e) { pending = []; }
+  if (!isTeacher) pending = pending.filter((o) => o.op === "set_name");
+  function persist() { try { localStorage.setItem(STORE, JSON.stringify(pending)); } catch (e) {} }
+  function applyLocal(op) {
+    const g = data.groups.find((x) => x.id === (op.id || op.group));
+    if (op.op === "set_name") { data.name = op.name; data.leaders.forEach((l) => { if (l.me) l.name = op.name; }); }
+    else if (op.op === "add_group") { if (!g) data.groups.push({ id: op.id, name: op.name, keyCount: 0, isNew: true }); }
+    else if (op.op === "rename_group" && g) g.name = op.name;
+    else if (op.op === "delete_group") data.groups = data.groups.filter((x) => x.id !== op.id);
+    else if (op.op === "answer_key" && g) { g.keyCount = keyCount(op.text); data.task = { group: g.name, count: g.keyCount }; }
+    else if (op.op === "set_prizes") data.prizes = op.prizes.slice();
+    else if (op.op === "set_deadline") data.deadline = op.date;
+  }
+  pending.forEach(applyLocal);
+  function queue(op, dedup, msg) {
+    if (dedup) pending = pending.filter((o) => o._k !== dedup);
+    if (dedup) op._k = dedup;
+    pending.push(op);
+    applyLocal(op);
+    persist();
+    render();
+    toast(msg || "Yozildi! Pastdagi «Saqlash» tugmasini bosing.");
+  }
+  function flush() {
+    if (!pending.length) return;
+    const ops = pending.map((o) => { const c = Object.assign({}, o); delete c._k; return c; });
+    if (send({ action: "batch", ops: ops }, "o'zgarishlar botga yuborilardi.") || DEMO) {
+      pending = []; persist(); render();
+    }
+  }
+  function discard() {
+    confirmBox("Saqlanmagan o'zgarishlar bekor qilinsinmi?", () => {
+      pending = []; persist(); location.reload();
+    });
+  }
+
+  // ---------- Ikonkalar ----------
+  const I = {
     cam: "M4 8h3l2-3h6l2 3h3v11H4zM12 9.5a3.5 3.5 0 1 0 0 7a3.5 3.5 0 1 0 0-7",
     fix: "M3 12a9 9 0 1 0 3-6.7M3 4v4h4",
     cup: "M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0zM17 5h3v2a3 3 0 0 1-3 3M7 5H4v2a3 3 0 0 0 3 3",
@@ -296,174 +401,396 @@
     gift: "M3 8h18v4H3zM12 8v13M5 12v9h14v-9M12 8C10 4 7 4 7 6s3 2 5 2c2 0 5 0 5-2s-3-2-5 2",
     check: "M5 12l5 5 9-10",
     chart: "M5 20V11M12 20V5M19 20v-6",
-    clock: "M12 3a9 9 0 1 0 0 18a9 9 0 1 0 0-18M12 7v5l3 2"
+    clock: "M12 3a9 9 0 1 0 0 18a9 9 0 1 0 0-18M12 7v5l3 2",
+    home: "M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z",
+    user: "M12 3.5a4 4 0 1 0 0 8a4 4 0 1 0 0-8M4 21a8 8 0 0 1 16 0",
+    back: "M15 5l-7 7 7 7",
+    edit: "M4 20h4L19 9l-4-4L4 16zM13.5 6.5l4 4",
+    trash: "M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13",
+    key: "M14 3.5a4.5 4.5 0 1 0 0 9a4.5 4.5 0 1 0 0-9M10.8 11.2L3 19v2h3l1-1v-2h2v-2h2l1.2-1.2",
+    lock: "M6 11h12v10H6zM8.5 11V8a3.5 3.5 0 0 1 7 0v3",
+    x: "M6 6l12 12M18 6L6 18",
+    arrow: "M9 5l7 7-7 7",
+    cal: "M4 6h16v15H4zM4 10h16M8 3v5M16 3v5"
   };
-  function icon(d, color, w) {
-    return '<svg viewBox="0 0 24 24" fill="none" stroke="' + (color || "#fff") + '" stroke-width="' + (w || 2.4) +
-      '" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="' + d + '"/></svg>';
-  }
-  var STAR = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.6 6.6L21 9.5l-5 4.4 1.5 6.6L12 17l-5.5 3.5L8 13.9 3 9.5l6.4-.9z" fill="#FFD23F" stroke="#E0AC00" stroke-width="1.2" stroke-linejoin="round"/></svg>';
-  function C(name) { return "--c:var(--" + name + ");--sh:var(--" + name + "-d)"; }
-  function stat(color, ic, label, value, note) {
-    var dark = color === "yellow";
-    return '<div class="stat' + (dark ? " dark" : "") + '" style="' + C(color) + '"><div class="ic">' + icon(ic, dark ? "#2B2160" : "#fff") +
-      '</div><div class="lb">' + esc(label) + '</div><div class="vl">' + esc(value) + '</div><div class="nt">' + esc(note) + "</div></div>";
-  }
-  function quick(color, ic, label, id, go) {
-    return '<button class="qbtn"' + (id ? ' id="' + id + '"' : "") + (go ? ' data-jump="' + go + '"' : "") + '><i style="' + C(color) + '">' +
-      icon(ic, color === "yellow" ? "#2B2160" : "#fff", 2.6) + "</i>" + esc(label) + "</button>";
-  }
-  function header() {
-    var teacher = data.role === "teacher";
-    var hi = teacher ? firstName(data.name) + " ustoz" : "Salom, " + firstName(data.name) + "!";
-    var sub = teacher ? "Bugun: " + esc((data.today || {}).homework || 0) + " ta vazifa"
-                      : STAR + esc(data.tokens) + " token";
-    var role = data.canSwitch
-      ? '<button class="round" id="role" style="background:#fff;--sh:#C9BDF2" aria-label="Rolni o\'zgartirish" title="Rolni o\'zgartirish">' + icon(I.swap, "#7B4DFF", 2.6) + "</button>"
-      : "";
-    return '<header class="top" id="top"><div class="hello">' + avatar() + '<div class="t"><b>' + esc(hi) + "</b><span>" + sub + "</span></div></div>" +
-      '<button class="round" data-jump="prizes" style="background:#FFE3EC;--sh:#F7BACD" aria-label="Sovg\'alar">' + icon(I.gift, "#FF5C8A", 2.4) + "</button>" +
-      role + "</header>";
-  }
-  function banner(lines, ribbon, who, small) {
-    return '<section class="banner"><h1 class="title' + (small ? " sm" : "") + '"><span class="l1">' + lines[0] + '</span><br><span class="l2">' + lines[1] +
-      '</span><br><span class="l3">' + lines[2] + '</span></h1><div class="ribbon">' + STAR + esc(ribbon) + "</div>" +
-      '<div class="hero-char">' + document.getElementById(who).innerHTML + "</div></section>";
-  }
-  function leadersList(rows, withPrizes) {
-    if (!rows || !rows.length) return '<div class="empty">Hozircha hech kim token yig\'magan. Birinchi bo\'l!</div>';
-    return '<div class="list">' + rows.map(function (p, i) {
-      var prize = withPrizes && data.prizes && data.prizes[i] ? "<small>" + esc(data.prizes[i]) + "</small>" : "";
-      return '<div class="person' + (p.me ? " me" : "") + '"><div class="medal m' + Math.min(i + 1, 4) + '">' + (i + 1) +
-        '</div><div class="nm">' + esc(cleanName(p.name) || p.name) + (p.me ? " (sen)" : "") + prize +
-        '</div><div class="tk">' + STAR + esc(p.tokens) + "</div></div>";
-    }).join("") + "</div>";
-  }
-  var GIFT_BOX = '<svg class="box" viewBox="0 0 80 80" aria-hidden="true"><rect x="10" y="32" width="60" height="42" rx="6" fill="#FF5C8A"/><rect x="6" y="24" width="68" height="14" rx="5" fill="#FF7FA3"/><rect x="34" y="24" width="12" height="50" fill="#FFD23F"/><path d="M40 24 C30 6 16 12 26 22 M40 24 C50 6 64 12 54 22" fill="none" stroke="#FFD23F" stroke-width="6" stroke-linecap="round"/></svg>';
-  var MONSTER = '<svg viewBox="0 0 80 80" aria-hidden="true"><path d="M18 30 L12 12 L28 24Z M62 30 L68 12 L52 24Z" fill="#FFD23F"/><ellipse cx="40" cy="48" rx="28" ry="26" fill="#9B6BFF"/><circle cx="40" cy="42" r="12" fill="#fff"/><circle cx="42" cy="42" r="6" fill="#2B2160"/><circle cx="44" cy="40" r="2" fill="#fff"/><path d="M30 60 Q40 68 50 60" fill="none" stroke="#2B2160" stroke-width="3.5" stroke-linecap="round"/></svg>';
-  var BADGES = '<section class="badges">' +
+  const icon = (d, color, w) =>
+    `<svg viewBox="0 0 24 24" fill="none" stroke="${color || "#fff"}" stroke-width="${w || 2.4}" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${d}"/></svg>`;
+  const STAR = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.6 6.6L21 9.5l-5 4.4 1.5 6.6L12 17l-5.5 3.5L8 13.9 3 9.5l6.4-.9z" fill="#FFD23F" stroke="#E0AC00" stroke-width="1.2" stroke-linejoin="round"/></svg>';
+  const C = (n) => `--c:var(--${n});--sh:var(--${n}-d)`;
+  const GIFT_BOX = '<svg class="box" viewBox="0 0 80 80" aria-hidden="true"><rect x="10" y="32" width="60" height="42" rx="6" fill="#FF5C8A"/><rect x="6" y="24" width="68" height="14" rx="5" fill="#FF7FA3"/><rect x="34" y="24" width="12" height="50" fill="#FFD23F"/><path d="M40 24 C30 6 16 12 26 22 M40 24 C50 6 64 12 54 22" fill="none" stroke="#FFD23F" stroke-width="6" stroke-linecap="round"/></svg>';
+  const MONSTER = '<svg viewBox="0 0 80 80" aria-hidden="true"><path d="M18 30 L12 12 L28 24Z M62 30 L68 12 L52 24Z" fill="#FFD23F"/><ellipse cx="40" cy="48" rx="28" ry="26" fill="#9B6BFF"/><circle cx="40" cy="42" r="12" fill="#fff"/><circle cx="42" cy="42" r="6" fill="#2B2160"/><circle cx="44" cy="40" r="2" fill="#fff"/><path d="M30 60 Q40 68 50 60" fill="none" stroke="#2B2160" stroke-width="3.5" stroke-linecap="round"/></svg>';
+  const BADGES = '<section class="badges">' +
     '<div><svg viewBox="0 0 24 24" fill="none" stroke="#27984F" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg>Xavfsiz</div>' +
-    '<div>' + icon(I.book, "#1683D6") + "O'rgan va o's</div>" +
+    `<div>${icon(I.book, "#1683D6")}O'rgan va o's</div>` +
     '<div><svg viewBox="0 0 24 24" fill="none" stroke="#DB7C00" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 14s1.5 2 4 2 4-2 4-2M9 9h.01M15 9h.01"/></svg>Quvnoq o\'qish</div></section>';
 
-  // ---------- O'quvchi ----------
-  function renderStudent() {
-    var top = data.leaders && data.leaders[0];
-    var need = top && !top.me ? Math.max(0, top.tokens - data.tokens + 1) : 0;
-    var goal = top && !top.me ? top.tokens + 1 : Math.max(data.tokens, 1);
-    var pct = Math.min(100, Math.round((data.tokens / goal) * 100));
-    var task = data.task
-      ? '<section class="card task" style="' + C("green") + '"><div class="deco"></div><h3>' + icon(I.book) + "Bugungi vazifa</h3>" +
-          '<div class="big">' + esc(data.task.group) + "</div><p>" + esc(data.task.count) + " ta savol · daftaringni rasmga ol</p>" +
-          '<div class="btns"><button class="b3 white" id="sendHw" style="color:#1E7A40">' + icon(I.cam, "#1E7A40") + "Yuborish</button>" +
-          '<button class="b3" id="fixHw" style="--c:#1F8A45;--sh:#166434">' + icon(I.fix) + "Tuzatish</button></div></section>"
-      : '<section class="card task" style="' + C("blue") + '"><div class="deco"></div><h3>' + icon(I.clock) + "Bugungi vazifa</h3>" +
-          "<div class=\"big\">Hali vazifa yo'q</div><p>Ustoz vazifa berishi bilan shu yerda chiqadi</p>" +
-          '<div class="btns"><button class="b3 white" id="sendHw" style="color:#1268AD">' + icon(I.cam, "#1268AD") + "Baribir yuborish</button></div></section>";
-    return header() +
+  // ---------- Qismlar ----------
+  function stat(color, ic, label, value, note, go) {
+    const dark = color === "yellow";
+    return `<div class="stat${dark ? " dark" : ""}${go ? " tap" : ""}" style="${C(color)}"${go ? ` data-go="${go}"` : ""}>` +
+      `<div class="ic">${icon(ic, dark ? "#2B2160" : "#fff")}</div><div class="lb">${esc(label)}</div>` +
+      `<div class="vl">${esc(value)}</div><div class="nt">${esc(note)}</div></div>`;
+  }
+  const quick = (color, ic, label, attrs) =>
+    `<button class="qbtn" ${attrs}><i style="${C(color)}">${icon(ic, color === "yellow" ? "#2B2160" : "#fff", 2.6)}</i>${esc(label)}</button>`;
+  const more = (go, text) => `<button class="more" data-go="${go}">${esc(text || "Hammasini ko'rish")}${icon(I.arrow, "#7B4DFF", 3)}</button>`;
+
+  function header() {
+    const hi = isTeacher ? firstName(data.name) + " ustoz" : "Salom, " + firstName(data.name) + "!";
+    const sub = isTeacher ? "Bugun: " + esc((data.today || {}).homework || 0) + " ta vazifa" : STAR + esc(data.tokens) + " token";
+    return `<header class="top"><button class="hello" data-go="profile" aria-label="Profil">${avatar()}<div class="t"><b>${esc(hi)}</b><span>${sub}</span></div></button>` +
+      `<button class="round" data-go="prizes" style="background:#FFE3EC;--sh:#F7BACD" aria-label="Sovg'alar">${icon(I.gift, "#FF5C8A", 2.4)}</button></header>`;
+  }
+  const pageHead = (title) =>
+    `<header class="top page-head"><button class="round" data-go="home" style="background:#fff;--sh:#C9BDF2" aria-label="Orqaga">${icon(I.back, "#7B4DFF", 3)}</button><h2>${esc(title)}</h2></header>`;
+  function banner(lines, ribbon, who, small) {
+    return `<section class="banner"><h1 class="title${small ? " sm" : ""}"><span class="l1">${lines[0]}</span><br><span class="l2">${lines[1]}</span><br><span class="l3">${lines[2]}</span></h1>` +
+      `<div class="ribbon">${STAR}${esc(ribbon)}</div><div class="hero-char">${document.getElementById(who).innerHTML}</div></section>`;
+  }
+  function leadersList(rows, withPrizes) {
+    if (!rows.length) return '<div class="empty">Hozircha hech kim token yig\'magan. Birinchi bo\'l!</div>';
+    return '<div class="list">' + rows.map((p, i) => {
+      const prize = withPrizes && data.prizes[i] ? `<small>${esc(data.prizes[i])}</small>` : "";
+      return `<div class="person${p.me ? " me" : ""}"><div class="medal m${Math.min(i + 1, 4)}">${i + 1}</div>` +
+        `<div class="nm">${esc(cleanName(p.name) || p.name)}${p.me ? " (sen)" : ""}${prize}</div><div class="tk">${STAR}${esc(p.tokens)}</div></div>`;
+    }).join("") + "</div>";
+  }
+  function progress() {
+    const top = data.leaders[0];
+    const need = top && !top.me ? Math.max(0, top.tokens - data.tokens + 1) : 0;
+    const goal = top && !top.me ? top.tokens + 1 : Math.max(data.tokens, 1);
+    return { top, need, goal, pct: Math.min(100, Math.round((data.tokens / goal) * 100)) };
+  }
+  function levelCard() {
+    const p = progress();
+    return `<section class="card level tap" data-go="stats"><div class="star">${STAR}<b>${esc(data.rank || "-")}</b></div>` +
+      `<div class="info"><strong>${data.rank === 1 ? "Sen birinchisan!" : "Super o'quvchi!"}</strong>` +
+      `<div class="bar"><i style="width:${p.pct}%"></i></div>` +
+      `<small>${esc(data.tokens)} / ${esc(p.goal)} token${p.need ? " · 1-o'ringa " + p.need + " qoldi" : ""}</small></div></section>`;
+  }
+  function teacherLevel() {
+    const t = data.today || {};
+    const pct = t.students ? Math.min(100, Math.round(((t.homework || 0) / t.students) * 100)) : 0;
+    return `<section class="card level tap" data-go="stats"><div class="star">${STAR}<b>${pct}%</b></div>` +
+      `<div class="info"><strong>Bugun ${esc(t.homework || 0)} ta vazifa keldi</strong><div class="bar"><i style="width:${pct}%"></i></div>` +
+      `<small>${esc(t.homework || 0)} / ${esc(t.students || 0)} o'quvchi · ${esc(t.active || 0)} ta faol</small></div></section>`;
+  }
+  function studentStats() {
+    return '<section class="grid" id="stats">' +
+      stat("orange", I.cup, "Tokenlarim", data.tokens, "jami balans", "stats") +
+      stat("purple", I.chart, "Reytingda", data.rank ? data.rank + "-o'rin" : "—", "TOP-5 ga kir!", "rating") +
+      stat("blue", I.book, "Topshirilgan", data.submitted, "ta vazifa", "stats") +
+      stat("pink", I.fire, "Ketma-ket", data.streak + " kun", "to'xtama!", "stats") + "</section>";
+  }
+  function teacherStats() {
+    const t = data.today || {};
+    return '<section class="grid">' +
+      stat("green", I.cam, "Bugun keldi", (t.homework || 0) + "/" + (t.students || 0), "o'quvchidan", "stats") +
+      stat("blue", I.users, "Faol o'quvchi", t.active || 0, "bugun", "stats") +
+      stat("orange", I.cup, "Berilgan token", t.tokens || 0, "bugun jami", "stats") +
+      stat("pink", I.fix, "Tuzatishlar", t.fixes || 0, "qayta yuborildi", "stats") + "</section>";
+  }
+  function giftCard() {
+    const p = progress();
+    const extra = isTeacher ? ". Bosib o'zgartiring" : p.need ? ". Senga " + p.need + " token qoldi!" : p.top && p.top.me ? ". Sen birinchisan!" : "";
+    return `<section class="card gift tap" data-go="prizes">${GIFT_BOX}<div><strong>Oy sovg'asi</strong><span>1-o'rin: ${esc(data.prizes[0] || "sovg'a")}${extra}</span></div></section>`;
+  }
+  const tip = (title, text) => `<section class="card tip">${MONSTER}<div><strong>${esc(title)}</strong><p>${esc(text)}</p></div></section>`;
+
+  // ---------- O'quvchi sahifalari ----------
+  function taskCard() {
+    return data.task
+      ? `<section class="card task" style="${C("green")}"><div class="deco"></div><h3>${icon(I.book)}Bugungi vazifa</h3>` +
+          `<div class="big">${esc(data.task.group)}</div><p>${esc(data.task.count)} ta savol · daftaringni rasmga ol</p>` +
+          `<div class="btns"><button class="b3 white" data-act="hw" style="color:#1E7A40">${icon(I.cam, "#1E7A40")}Yuborish</button>` +
+          `<button class="b3" data-act="fix" style="--c:#1F8A45;--sh:#166434">${icon(I.fix)}Tuzatish</button></div></section>`
+      : `<section class="card task" style="${C("blue")}"><div class="deco"></div><h3>${icon(I.clock)}Bugungi vazifa</h3>` +
+          `<div class="big">Hali vazifa yo'q</div><p>Ustoz vazifa berishi bilan shu yerda chiqadi</p>` +
+          `<div class="btns"><button class="b3 white" data-act="hw" style="color:#1268AD">${icon(I.cam, "#1268AD")}Baribir yuborish</button></div></section>`;
+  }
+  const S = {
+    home: () => header() +
       banner(["O'QI,", "YOZ,", "YUT!"], "Ingliz tili — quvnoq!", "char-student") +
       '<nav class="quick" aria-label="Tezkor tugmalar">' +
-        quick("green", I.cam, "Vazifa", "qSend") + quick("orange", I.fix, "Tuzatish", "qFix") +
-        quick("yellow", I.cup, "Reyting", null, "rating") + quick("pink", I.gift, "Sovg'a", null, "prizes") +
-        quick("blue", I.chart, "Natija", null, "stats") + "</nav>" +
-      task +
-      '<section class="card level"><div class="star">' + STAR + "<b>" + esc(data.rank || "-") + "</b></div>" +
-        '<div class="info"><strong>' + (data.rank === 1 ? "Sen birinchisan!" : "Super o'quvchi!") + "</strong>" +
-        '<div class="bar"><i style="width:' + pct + '%"></i></div>' +
-        "<small>" + esc(data.tokens) + " / " + esc(goal) + " token" + (need ? " · 1-o'ringa " + need + " qoldi" : "") + "</small></div></section>" +
-      '<section class="grid" id="stats">' +
-        stat("orange", I.cup, "Tokenlarim", data.tokens, "jami balans") +
-        stat("purple", I.chart, "Reytingda", data.rank ? data.rank + "-o'rin" : "—", "TOP-5 ga kir!") +
-        stat("blue", I.book, "Topshirilgan", data.submitted, "ta vazifa") +
-        stat("pink", I.fire, "Ketma-ket", data.streak + " kun", "to'xtama!") +
-      "</section>" +
-      '<section class="card" id="rating"><div class="row"><h3>' + icon(I.cup, "#7B4DFF") + 'Reyting</h3><div class="tag">' + daysLeft() + " kun qoldi</div></div>" +
-        leadersList(data.leaders, false) + "</section>" +
-      '<section class="card gift" id="prizes">' + GIFT_BOX + "<div><strong>Oy sovg'asi</strong><span>1-o'rin: " + esc((data.prizes || [])[0] || "sovg'a") +
-        (need ? ". Senga " + need + " token qoldi!" : top && top.me ? ". Sen birinchisan!" : "") + "</span></div></section>" +
-      '<section class="card tip">' + MONSTER + "<div><strong>Maslahat</strong><p>Har kuni vazifa yuborsang, ketma-ketliging oshadi va ko'proq token olasan!</p></div></section>" +
-      BADGES;
-  }
+        quick("green", I.cam, "Vazifa", 'data-act="hw"') + quick("orange", I.fix, "Tuzatish", 'data-act="fix"') +
+        quick("yellow", I.cup, "Reyting", 'data-go="rating"') + quick("pink", I.gift, "Sovg'a", 'data-go="prizes"') +
+        quick("blue", I.chart, "Natija", 'data-go="stats"') + "</nav>" +
+      taskCard() + levelCard() + studentStats() +
+      `<section class="card"><div class="row"><h3>${icon(I.cup, "#7B4DFF")}Reyting</h3><div class="tag">${daysLeft()} kun qoldi</div></div>` +
+        leadersList(data.leaders.slice(0, 3)) + more("rating") + "</section>" +
+      giftCard() + tip("Maslahat", "Har kuni vazifa yuborsang, ketma-ketliging oshadi va ko'proq token olasan!") + BADGES,
 
-  // ---------- Ustoz ----------
-  var picked = (data.groups && data.groups[0] && data.groups[0].id) || "";
-  function renderTeacher() {
-    var t = data.today || {};
-    var chips = (data.groups || []).map(function (g) {
-      return '<button class="chip' + (g.id === picked ? " on" : "") + '" data-group="' + esc(g.id) + '">' + esc(g.name) + "</button>";
-    }).join("");
-    var groups = (data.groups || []).map(function (g) {
-      return '<div class="group">' + esc(g.name) + (g.keyCount
-        ? '<span class="ok">' + esc(g.keyCount) + " ta savol</span>" : "<span>vazifa berilmagan</span>") + "</div>";
-    }).join("");
-    var pct = t.students ? Math.min(100, Math.round(((t.homework || 0) / t.students) * 100)) : 0;
-    return header() +
+    stats: () => pageHead("Natijalarim") + levelCard().replace(' tap" data-go="stats"', '"') + studentStats().replace(/ tap" style/g, '" style').replace(/ data-go="(stats|rating)"/g, "") +
+      `<section class="card"><h3>${icon(I.cup, "#7B4DFF")}Qanday token olaman?</h3><div class="rules">` +
+        `<div><i style="${C("green")}">${icon(I.cam)}</i>Uy vazifasini yuborish<em>+5</em></div>` +
+        `<div><i style="${C("orange")}">${icon(I.fix)}</i>Xatoni tuzatib yuborish<em>+3</em></div>` +
+        `<div><i style="${C("pink")}">${icon(I.fire)}</i>Har kuni yuborsang — ketma-ketlik oshadi<em>🔥</em></div></div>` +
+        `<button class="b3 wide" data-act="hw" style="${C("green")};margin-top:14px">${icon(I.cam)}Vazifa yuborish</button></section>`,
+
+    rating: () => {
+      const meIn = data.leaders.some((l) => l.me);
+      return pageHead("Reyting") +
+        `<section class="card level"><div class="star">${STAR}<b>${esc(data.rank || "-")}</b></div><div class="info"><strong>${data.rank ? "Sen " + data.rank + "-o'rindasan" : "Hali reytingda yo'qsan"}</strong>` +
+          `<small>Marafon tugashiga ${daysLeft()} kun qoldi</small></div></section>` +
+        `<section class="card"><h3>${icon(I.cup, "#7B4DFF")}Eng faol o'quvchilar</h3>${leadersList(data.leaders, true)}` +
+          (!meIn && data.rank ? `<p class="note" style="margin-top:10px">Sen ${data.rank}-o'rindasan, ${esc(data.tokens)} token. Oldinga!</p>` : "") + "</section>" +
+        tip("Bilasanmi?", "Reyting har safar vazifa yuborganingda yangilanadi. Eng ko'p token yig'gan 3 kishi sovg'a oladi!");
+    },
+
+    prizes: () => {
+      const p = progress();
+      return pageHead("Sovg'alar") +
+        `<section class="card gift">${GIFT_BOX}<div><div class="big-count"><b>${daysLeft()}</b><span>kun qoldi</span></div><span>Muddat: ${esc(data.deadline)}</span></div></section>` +
+        `<section class="card"><h3>${icon(I.gift, "#7B4DFF")}Kim nima yutadi?</h3><div class="list">` +
+          data.prizes.map((pr, i) => `<div class="prize"><div class="medal m${i + 1}">${i + 1}</div><div><b>${esc(pr)}</b><small>${i + 1}-o'rin</small></div></div>`).join("") +
+        `</div>${p.need ? `<p class="note" style="margin-top:12px">1-o'ringa chiqish uchun senga yana <b>${p.need}</b> token kerak.</p>` : ""}</section>` +
+        tip("Maslahat", "Tuzatilgan vazifa uchun ham token beriladi — xatolardan qo'rqma!");
+    },
+
+    profile: () => profilePage()
+  };
+
+  // ---------- Ustoz sahifalari ----------
+  let picked = (data.groups[0] && data.groups[0].id) || "";
+  let editing = null; // {id, mode: "rename" | "key"}
+  function keyForm() {
+    if (!data.groups.some((g) => g.id === picked)) picked = (data.groups[0] && data.groups[0].id) || "";
+    const chips = data.groups.map((g) =>
+      `<button class="chip${g.id === picked ? " on" : ""}" data-pick="${esc(g.id)}">${esc(g.name)}</button>`).join("");
+    return `<section class="card form" id="new"><h3>${icon(I.plus, "#7B4DFF")}Yangi vazifa</h3>` +
+      (data.groups.length
+        ? `<div class="lbl">Guruhni tanlang</div><div class="chips">${chips}</div>` +
+          `<label for="key">Javob kaliti</label><textarea id="key" rows="3" placeholder="1: went, 2: didn't go, 3: Did you see"></textarea>` +
+          `<button class="b3 wide" data-act="saveKey" style="${C("green")}">${icon(I.check)}Saqlash va yuborish</button>`
+        : `<p class="note">Avval guruh qo'shing.</p><button class="b3 wide" data-go="groups" style="${C("purple")}">${icon(I.plus)}Guruh qo'shish</button>`) +
+      "</section>";
+  }
+  function groupCard(g) {
+    const ed = editing && editing.id === g.id ? editing.mode : "";
+    const badge = g.isNew ? '<span class="pill new">yangi</span>' : g.keyCount ? `<span class="pill ok">${esc(g.keyCount)} ta savol</span>` : '<span class="pill">vazifa yo\'q</span>';
+    let body = "";
+    if (ed === "rename") {
+      body = `<div class="inline"><input class="input" id="rn" maxlength="40" value="${esc(g.name)}" aria-label="Yangi nom"><button class="b3" data-act="rename" data-id="${esc(g.id)}" style="${C("purple")}">${icon(I.check)}</button></div>`;
+    } else if (ed === "key") {
+      body = `<textarea id="gk" rows="3" placeholder="1: went, 2: didn't go, 3: Did you see"></textarea>` +
+        `<button class="b3 wide" data-act="gkey" data-id="${esc(g.id)}" style="${C("green")}">${icon(I.check)}Kalitni yozish</button>`;
+    }
+    return `<div class="gcard"><div class="row"><b>${esc(g.name)}</b>${badge}</div>${body}` +
+      `<div class="acts"><button class="mini" data-edit="rename" data-id="${esc(g.id)}">${icon(I.edit, "#5A2FD6")}${ed === "rename" ? "Yopish" : "Nomi"}</button>` +
+      `<button class="mini" data-edit="key" data-id="${esc(g.id)}">${icon(I.key, "#27984F")}${ed === "key" ? "Yopish" : "Kalit"}</button>` +
+      `<button class="mini danger" data-act="del" data-id="${esc(g.id)}" aria-label="O'chirish">${icon(I.trash, "#D93A68")}</button></div></div>`;
+  }
+  const T = {
+    home: () => header() +
       banner(["O'RGAT,", "TEKSHIR,", "MAQTA!"], "Ustoz paneli", "char-teacher", true) +
       '<nav class="quick" aria-label="Tezkor tugmalar">' +
-        quick("green", I.plus, "Vazifa", null, "new") + quick("blue", I.chart, "Bugun", null, "stats") +
-        quick("orange", I.users, "Guruhlar", null, "groups") + quick("yellow", I.cup, "Reyting", null, "rating") +
-        quick("pink", I.gift, "Sovg'a", null, "rating") + "</nav>" +
-      '<section class="card level"><div class="star">' + STAR + "<b>" + pct + "%</b></div>" +
-        '<div class="info"><strong>Bugun ' + esc(t.homework || 0) + " ta vazifa keldi</strong>" +
-        '<div class="bar"><i style="width:' + pct + '%"></i></div>' +
-        "<small>" + esc(t.homework || 0) + " / " + esc(t.students || 0) + " o'quvchi · " + esc(t.active || 0) + " ta faol</small></div></section>" +
-      '<section class="card form" id="new"><h3>' + icon(I.plus, "#7B4DFF") + "Yangi vazifa</h3>" +
-        '<div class="lbl">Guruhni tanlang</div><div class="chips">' + chips + "</div>" +
-        '<label for="key">Javob kaliti</label>' +
-        "<textarea id=\"key\" rows=\"3\" placeholder=\"1: went, 2: didn't go, 3: Did you see\"></textarea>" +
-        '<button class="b3 wide" id="saveKey" style="' + C("green") + '">' + icon(I.check) + "Saqlash va yuborish</button></section>" +
-      '<section class="grid" id="stats">' +
-        stat("green", I.cam, "Bugun keldi", (t.homework || 0) + "/" + (t.students || 0), "o'quvchidan") +
-        stat("blue", I.users, "Faol o'quvchi", t.active || 0, "bugun") +
-        stat("orange", I.cup, "Berilgan token", t.tokens || 0, "bugun jami") +
-        stat("pink", I.fix, "Tuzatishlar", t.fixes || 0, "qayta yuborildi") +
-      "</section>" +
-      '<section class="card" id="groups"><h3>' + icon(I.users, "#7B4DFF") + 'Guruhlarim</h3><div class="list">' + groups + "</div></section>" +
-      '<section class="card" id="rating"><div class="row"><h3>' + icon(I.gift, "#7B4DFF") + "Reyting va sovg'alar</h3><div class=\"tag\">" + daysLeft() + " kun</div></div>" +
-        leadersList((data.leaders || []).slice(0, 3), true) + '</section><span id="prizes"></span>' +
-      '<section class="card tip">' + MONSTER + "<div><strong>Ustozga maslahat</strong><p>Javob kalitini darsdan keyin darhol kiriting — o'quvchilar vazifani o'sha kuni yuborishadi.</p></div></section>";
+        quick("green", I.plus, "Vazifa", 'data-scroll="new"') + quick("blue", I.chart, "Bugun", 'data-go="stats"') +
+        quick("orange", I.users, "Guruhlar", 'data-go="groups"') + quick("yellow", I.cup, "Reyting", 'data-go="rating"') +
+        quick("pink", I.gift, "Sovg'a", 'data-go="prizes"') + "</nav>" +
+      teacherLevel() + keyForm() + teacherStats() +
+      `<section class="card"><h3>${icon(I.users, "#7B4DFF")}Guruhlarim</h3><div class="list">` +
+        (data.groups.map((g) => `<div class="group">${esc(g.name)}${g.keyCount ? `<span class="ok">${esc(g.keyCount)} ta savol</span>` : "<span>vazifa yo'q</span>"}</div>`).join("") || '<div class="empty">Hali guruh yo\'q</div>') +
+        `</div>${more("groups", "Qo'shish va o'zgartirish")}</section>` +
+      `<section class="card"><div class="row"><h3>${icon(I.cup, "#7B4DFF")}Reyting</h3><div class="tag">${daysLeft()} kun</div></div>` +
+        leadersList(data.leaders.slice(0, 3), true) + more("rating") + "</section>" +
+      giftCard() + tip("Ustozga maslahat", "Javob kalitini darsdan keyin darhol kiriting — o'quvchilar vazifani o'sha kuni yuborishadi."),
+
+    groups: () => pageHead("Guruhlarim") +
+      `<section class="card form"><h3>${icon(I.plus, "#7B4DFF")}Yangi guruh qo'shish</h3>` +
+        `<div class="inline"><input class="input" id="ng" maxlength="40" placeholder="Masalan: 5-A sinf" aria-label="Guruh nomi"><button class="b3" data-act="addGroup" style="${C("green")}">${icon(I.plus)}Qo'shish</button></div>` +
+        `<p class="note">Har bir sinf yoki guruh uchun alohida nom bering.</p></section>` +
+      `<section class="card"><h3>${icon(I.users, "#7B4DFF")}Barcha guruhlar (${data.groups.length})</h3><div class="list">` +
+        (data.groups.map(groupCard).join("") || '<div class="empty">Hali guruh yo\'q. Yuqorida qo\'shing!</div>') + "</div></section>",
+
+    stats: () => pageHead("Bugungi natijalar") + teacherLevel().replace(' tap" data-go="stats"', '"') +
+      teacherStats().replace(/ tap" style/g, '" style').replace(/ data-go="stats"/g, "") +
+      `<section class="card"><h3>${icon(I.key, "#7B4DFF")}Javob kaliti bor guruhlar</h3><div class="list">` +
+        (data.groups.filter((g) => g.keyCount).map((g) => `<div class="group">${esc(g.name)}<span class="ok">${esc(g.keyCount)} ta savol</span></div>`).join("") ||
+          '<div class="empty">Hali javob kaliti kiritilmagan</div>') + `</div>${more("groups", "Guruhlarga o'tish")}</section>`,
+
+    rating: () => pageHead("Reyting") +
+      `<section class="card"><div class="row"><h3>${icon(I.cup, "#7B4DFF")}Eng faol o'quvchilar</h3><div class="tag">${daysLeft()} kun</div></div>${leadersList(data.leaders, true)}</section>` +
+      tip("Maslahat", "Oy oxirida TOP-3 o'quvchini sinf oldida taqdirlang — boshqalar ham harakat qiladi!"),
+
+    prizes: () => pageHead("Sovg'alar") +
+      `<section class="card gift">${GIFT_BOX}<div><div class="big-count"><b>${daysLeft()}</b><span>kun qoldi</span></div><span>Muddat: ${esc(data.deadline)}</span></div></section>` +
+      `<section class="card form"><h3>${icon(I.edit, "#7B4DFF")}Sovg'alarni o'zgartirish</h3>` +
+        [0, 1, 2].map((i) => `<div class="prize"><div class="medal m${i + 1}">${i + 1}</div><input class="input" id="pr${i}" maxlength="60" value="${esc(data.prizes[i] || "")}" placeholder="${i + 1}-o'rin sovg'asi" aria-label="${i + 1}-o'rin sovg'asi"></div>`).join("") +
+        `<div class="field"><label for="dl">Marafon tugash sanasi</label><input class="input" id="dl" type="date" value="${esc(data.deadline)}"></div>` +
+        `<button class="b3 wide" data-act="prizes" style="${C("purple")}">${icon(I.check)}O'zgarishni yozish</button></section>`,
+
+    profile: () => profilePage()
+  };
+
+  // ---------- Profil (ikkala rol uchun) ----------
+  function profilePage() {
+    const roleCard = data.canSwitch && !DEMO
+      ? `<section class="card form"><h3>${icon(I.swap, "#7B4DFF")}Rolni o'zgartirish</h3>` +
+          `<p class="note">Hozir: <b>${isTeacher ? "Ustoz" : "O'quvchi"}</b>. ${isTeacher ? "O'quvchi ko'rinishini sinab ko'rishingiz mumkin." : "Ustoz bo'limi PIN kod bilan himoyalangan."}</p>` +
+          `<button class="b3 wide" data-act="role" style="${C(isTeacher ? "blue" : "pink")}">${icon(isTeacher ? I.user : I.lock)}${isTeacher ? "O'quvchi bo'lib ko'rish" : "Ustoz bo'limiga o'tish"}</button></section>`
+      : `<div class="lock">${icon(I.lock, "#7A5600")}${DEMO ? "Bu namuna. Haqiqiy profil uchun ilovani botdagi «📱 Ilovani ochish» tugmasi orqali oching." : "Ustoz bo'limi faqat ustozlar uchun. Siz o'quvchi bo'limidasiz."}</div>`;
+    return pageHead("Profilim") +
+      `<section class="card profile">${avatar()}<strong>${esc(cleanName(data.name) || data.name)}</strong><span class="pill">${isTeacher ? "Ustoz" : "O'quvchi"}</span></section>` +
+      `<section class="card form"><h3>${icon(I.edit, "#7B4DFF")}Ismimni o'zgartirish</h3>` +
+        `<div class="field"><label for="nm">Ism va familiya</label><input class="input" id="nm" maxlength="40" value="${esc(cleanName(data.name) || data.name)}" placeholder="Masalan: Ali Valiyev"></div>` +
+        `<p class="note">Bu ism reytingda va ustozga ko'rinadi.</p>` +
+        `<button class="b3 wide" data-act="name" style="${C("green")}">${icon(I.check)}Ismni yozish</button></section>` +
+      roleCard;
   }
 
-  // ---------- Chizish ----------
-  function jump(id) {
-    var el = document.getElementById(id);
-    if (el) el.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" });
+  // ---------- Sahifalar va menyu ----------
+  const PAGES = isTeacher ? T : S;
+  const NAV = isTeacher
+    ? [["home", I.home, "Asosiy"], ["groups", I.users, "Guruhlar"], ["rating", I.cup, "Reyting"], ["prizes", I.gift, "Sovg'alar"], ["profile", I.user, "Profil"]]
+    : [["home", I.home, "Asosiy"], ["stats", I.chart, "Natijalar"], ["rating", I.cup, "Reyting"], ["prizes", I.gift, "Sovg'alar"], ["profile", I.user, "Profil"]];
+  let view = "home";
+  function go(v) {
+    if (!PAGES[v]) v = "home";
+    if (v === "home") history.replaceState(null, "", location.pathname + location.search);
+    else location.hash = "/" + v;
+    route();
+  }
+  function route() {
+    const h = location.hash.replace(/^#\/?/, "");
+    view = PAGES[h] ? h : "home";
+    editing = null;
+    render();
+    scrollTo(0, 0);
+  }
+  function renderNav() {
+    document.getElementById("nav").innerHTML = NAV.map(([id, ic, label]) =>
+      `<button class="${id === view ? "on" : ""}" data-go="${id}" aria-label="${esc(label)}">${icon(ic, "currentColor", 2.4)}${esc(label)}</button>`).join("");
+  }
+  function renderPending() {
+    const bar = document.getElementById("pending");
+    document.body.classList.toggle("has-pending", pending.length > 0);
+    if (!pending.length) { bar.style.display = "none"; return; }
+    bar.style.display = "flex";
+    bar.innerHTML = `<button class="x" data-act="discard" aria-label="Bekor qilish">${icon(I.x, "#fff", 2.6)}</button>` +
+      `<span>${pending.length} ta o'zgarish saqlanmagan<small>Saqlang — bot tasdiqlaydi</small></span>` +
+      `<button class="b3" data-act="flush" style="${C("green")}">${icon(I.check)}Saqlash</button>`;
   }
   function render() {
-    document.getElementById("app").innerHTML = (data.role === "teacher" ? renderTeacher() : renderStudent()) +
+    document.getElementById("app").innerHTML = PAGES[view]() +
       (DEMO ? '<div class="demo"><span>Namuna rejimi</span></div>' : "");
-    bind();
+    renderNav();
+    renderPending();
+    if (tg && tg.BackButton) { try { view === "home" ? tg.BackButton.hide() : tg.BackButton.show(); } catch (e) {} }
   }
-  function bind() {
-    var $ = function (id) { return document.getElementById(id); };
-    function on(id, fn) { if ($(id)) $(id).onclick = fn; }
-    on("role", function () {
-      var next = data.role === "teacher" ? "student" : "teacher";
-      if (DEMO) { data.role = next; data.name = next === "teacher" ? "Muxlisa" : "Ali"; render(); scrollTo(0, 0); return; }
-      send({ action: "set_role", role: next }, "rol o'zgardi");
-    });
-    var hw = function () { send({ action: "send_homework" }, "bot sendan daftar rasmini so'raydi."); };
-    var fx = function () { send({ action: "fix_homework" }, "bot tuzatilgan rasmni so'raydi."); };
-    on("sendHw", hw); on("qSend", hw); on("fixHw", fx); on("qFix", fx);
-    document.querySelectorAll("#app [data-jump]").forEach(function (b) {
-      b.onclick = function () { jump(b.getAttribute("data-jump")); };
-    });
-    document.querySelectorAll("[data-group]").forEach(function (b) {
-      b.onclick = function () { picked = b.getAttribute("data-group"); render(); $("new").scrollIntoView(); };
-    });
-    on("saveKey", function () {
-      var text = $("key").value.trim();
-      if (!/\d+\s*[:.)\-]/.test(text)) { toast("Javob kalitini shunday yozing: 1: went, 2: didn't go"); return; }
-      send({ action: "answer_key", group: picked, text: text }, "javob kaliti saqlandi.");
-    });
+
+  // ---------- PIN oynasi ----------
+  function roleSwitch() {
+    if (pending.length) { toast("Avval o'zgarishlarni saqlang yoki bekor qiling."); return; }
+    if (isTeacher) { confirmBox("O'quvchi ko'rinishiga o'tasizmi?", () => send({ action: "set_role", role: "student" }, "")); return; }
+    if (!data.pin) {
+      confirmBox("Ustoz bo'limiga o'tasizmi?", () => send({ action: "set_role", role: "teacher" }, ""));
+      return;
+    }
+    const m = document.getElementById("modal");
+    m.innerHTML = `<div class="sheet" role="dialog" aria-modal="true" aria-labelledby="pinT"><h3 id="pinT">🔐 Ustoz PIN kodi</h3>` +
+      `<p class="note">PIN kodni faqat ustoz biladi. Noto'g'ri bo'lsa, o'tib bo'lmaydi.</p>` +
+      `<input class="input pin" id="pin" type="password" inputmode="numeric" autocomplete="off" maxlength="12" aria-label="PIN kod">` +
+      `<div class="two"><button class="b3 ghost" data-act="pinNo">Bekor</button><button class="b3" data-act="pinOk" style="${C("purple")}">Kirish</button></div></div>`;
+    m.style.display = "flex";
+    setTimeout(() => { const p = document.getElementById("pin"); if (p) p.focus(); }, 50);
   }
-  document.querySelectorAll(".nav [data-go]").forEach(function (b) {
-    b.onclick = function () {
-      jump(b.getAttribute("data-go"));
-      document.querySelectorAll(".nav button").forEach(function (x) { x.classList.toggle("on", x === b); });
-    };
+  function closeModal() { const m = document.getElementById("modal"); m.style.display = "none"; m.innerHTML = ""; }
+
+  // ---------- Tugmalar ----------
+  const val = (id) => { const el = document.getElementById(id); return el ? el.value : ""; };
+  const ACT = {
+    hw: () => send({ action: "send_homework" }, "bot sendan daftar rasmini so'raydi."),
+    fix: () => send({ action: "fix_homework" }, "bot tuzatilgan rasmni so'raydi."),
+    flush: flush,
+    discard: discard,
+    role: roleSwitch,
+    pinNo: closeModal,
+    pinOk: () => {
+      const pin = val("pin").trim();
+      if (!pin) { toast("PIN kodni yozing"); return; }
+      closeModal();
+      send({ action: "set_role", role: "teacher", pin: pin }, "");
+    },
+    name: () => {
+      const name = oneLine(val("nm"));
+      if (name.length < 2) { toast("Ism kamida 2 ta harf bo'lsin"); return; }
+      queue({ op: "set_name", name: name }, "name", "Ism yozildi! Endi «Saqlash» tugmasini bosing.");
+    },
+    saveKey: () => {
+      const text = val("key").trim();
+      if (!keyCount(text)) { toast("Javob kalitini shunday yozing: 1: went, 2: didn't go"); return; }
+      queue({ op: "answer_key", group: picked, text: text }, "key:" + picked);
+      flush();
+    },
+    addGroup: () => {
+      const name = oneLine(val("ng"));
+      if (name.length < 2) { toast("Guruh nomini yozing (kamida 2 ta harf)"); return; }
+      if (data.groups.some((g) => g.name.toLowerCase() === name.toLowerCase())) { toast("Bunday nomli guruh bor"); return; }
+      queue({ op: "add_group", id: "new" + Date.now().toString(36), name: name }, null, "Guruh qo'shildi! «Saqlash» ni bosishni unutmang.");
+    },
+    rename: (b) => {
+      const id = b.getAttribute("data-id");
+      const name = oneLine(val("rn"));
+      if (name.length < 2) { toast("Nom kamida 2 ta harf bo'lsin"); return; }
+      editing = null;
+      queue({ op: "rename_group", id: id, name: name }, "rn:" + id, "Nomi o'zgardi! «Saqlash» ni bosing.");
+    },
+    gkey: (b) => {
+      const id = b.getAttribute("data-id");
+      const text = val("gk").trim();
+      if (!keyCount(text)) { toast("Javob kalitini shunday yozing: 1: went, 2: didn't go"); return; }
+      editing = null;
+      queue({ op: "answer_key", group: id, text: text }, "key:" + id);
+    },
+    del: (b) => {
+      const id = b.getAttribute("data-id");
+      const g = data.groups.find((x) => x.id === id);
+      if (!g) return;
+      confirmBox(`«${g.name}» guruhini o'chirasizmi?`, () => {
+        queue({ op: "delete_group", id: id }, null, "O'chirildi. «Saqlash» ni bosing.");
+      });
+    },
+    prizes: () => {
+      const prizes = [0, 1, 2].map((i) => oneLine(val("pr" + i), 60)).filter(Boolean);
+      if (!prizes.length) { toast("Kamida bitta sovg'a yozing"); return; }
+      const dl = val("dl");
+      if (prizes.join("|") !== data.prizes.join("|")) queue({ op: "set_prizes", prizes: prizes }, "prizes", "Sovg'alar yozildi! «Saqlash» ni bosing.");
+      if (/^\d{4}-\d{2}-\d{2}$/.test(dl) && dl !== data.deadline) queue({ op: "set_deadline", date: dl }, "deadline", "Yozildi! «Saqlash» ni bosing.");
+    }
+  };
+  document.addEventListener("click", (e) => {
+    const b = e.target.closest("[data-go],[data-act],[data-pick],[data-edit],[data-scroll]");
+    if (!b) return;
+    if (b.hasAttribute("data-act")) { const f = ACT[b.getAttribute("data-act")]; if (f) f(b); return; }
+    if (b.hasAttribute("data-go")) { go(b.getAttribute("data-go")); return; }
+    if (b.hasAttribute("data-pick")) {
+      const text = val("key");
+      picked = b.getAttribute("data-pick");
+      render();
+      const k = document.getElementById("key"); if (k) k.value = text;
+      return;
+    }
+    if (b.hasAttribute("data-scroll")) {
+      const el = document.getElementById(b.getAttribute("data-scroll"));
+      if (el) el.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" });
+      return;
+    }
+    if (b.hasAttribute("data-edit")) {
+      const id = b.getAttribute("data-id"), mode = b.getAttribute("data-edit");
+      editing = editing && editing.id === id && editing.mode === mode ? null : { id: id, mode: mode };
+      render();
+      const f = document.getElementById(mode === "rename" ? "rn" : "gk"); if (f) f.focus();
+    }
   });
-  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", render); else render();
+  document.addEventListener("keydown", (e) => {
+    if (e.key !== "Enter" || !e.target.id) return;
+    const map = { ng: "addGroup", nm: "name", pin: "pinOk" };
+    if (e.target.id === "rn") { const b = document.querySelector('[data-act="rename"]'); if (b) ACT.rename(b); return; }
+    if (map[e.target.id]) { e.preventDefault(); ACT[map[e.target.id]](); }
+  });
+  window.addEventListener("hashchange", route);
+  if (tg && tg.BackButton) { try { tg.BackButton.onClick(() => go("home")); } catch (e) {} }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", route); else route();
 })();
 </script>
 </body>

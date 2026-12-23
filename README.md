@@ -13,42 +13,37 @@ English language teachers spend hours every week manually checking routine exerc
 * **Extensible Architecture:** Built so developers and educators can self-host or adapt it for other languages and subjects.
 
 ## 🛠 Tech Stack
-* **Bot & Backend:** `[Python / Node.js / aiogram / grammY — o'zingiz ishlatgan texnologiyani yozing]`
-* **Frontend (Mini App):** `[React / Vue / Vanilla JS / HTML & CSS]`
-* **Database:** `[PostgreSQL / SQLite / MongoDB]`
+* **Bot & Backend:** Python / Telegram Bot API
+* **Frontend (Mini App):** HTML, CSS, JavaScript
+* **Database:** SQLite / PostgreSQL
 
 ## 🚀 Getting Started
 
 ### Prerequisites
 * Telegram Bot Token from [@BotFather](https://t.me)
-* `[Python 3.10+ / Node.js 18+]`
+* Python 3.10+
 
 ### Installation
 1. **Clone the repository:**
    ```bash
    git clone https://github.com
-   cd YOUR_REPO_NAME
+   cd english-bot-app
    ```
 
 2. **Install dependencies:**
    ```bash
-   # For Python:
    pip install -r requirements.txt
-
-   # Or for Node.js:
-   npm install
    ```
 
 3. **Configure environment variables:**
    Create a `.env` file in the root directory and add your credentials:
    ```env
    BOT_TOKEN=your_telegram_bot_token_here
-   DATABASE_URL=your_database_connection_string
    ```
 
 4. **Run the application:**
    ```bash
-   # python main.py  OR  npm start
+   python main.py
    ```
 
 ## 🤝 Contributing
@@ -62,3 +57,4 @@ Contributions, issues, and feature requests are welcome! Feel free to check the 
 
 ## 📄 License
 Distributed under the MIT License. See `LICENSE` for more information.
+
